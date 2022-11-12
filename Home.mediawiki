@@ -20,10 +20,15 @@ Review:https://yelp-reviews-dataset.s3.us-east-2.amazonaws.com/yelp_academic_dat
 
 User:https://yelp-reviews-dataset.s3.us-east-2.amazonaws.com/yelp_academic_dataset_user.json
 
+<img width="1440" alt="cluster configuration" src="https://user-images.githubusercontent.com/42550664/201446756-3c7856c2-9697-4e89-a7bf-76de2344660b.png">
+
+
+
+
 <img width="616" alt="Screenshot 2022-11-11 at 7 12 03 PM" src="https://user-images.githubusercontent.com/42550664/201446569-34df51df-9e34-4f46-a49e-6a09ed087577.png">
 
 
-<img width="886" alt="Screenshot 2022-11-11 at 7 11 38 PM" src="https://user-images.githubusercontent.com/42550664/201446597-e9920566-ef5f-4ffa-a9f9-d67173510681.png">
+
 
 
 
